@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kyrierpartner.ru/sitemap.xml
