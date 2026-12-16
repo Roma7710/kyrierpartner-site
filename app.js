@@ -9,7 +9,7 @@ document.addEventListener("click", function (ev) {
   } catch (e) {}
 }, true);
 
-// Липкая кнопка (мобильный): видна, когда кнопка первого экрана ушла из вида,
+// Липкая кнопка (мобильный): видна, когда карточки форматов первого экрана ушли из вида,
 // и скрыта, пока на экране тёмный блок или подвал.
 (function () {
   var bar = document.getElementById("sticky");
@@ -21,7 +21,7 @@ document.addEventListener("click", function (ev) {
     bar.classList.toggle("on", on);
     if (link) { link.tabIndex = on ? 0 : -1; }
   }
-  [["hero", "hero-btn"], ["cta", "transport-cta"], ["foot", "foot"]].forEach(function (p) {
+  [["hero", "hero-formats"], ["cta", "transport-cta"], ["foot", "foot"]].forEach(function (p) {
     var el = document.getElementById(p[1]);
     if (!el) { return; }
     new IntersectionObserver(function (e) { vis[p[0]] = e[0].isIntersecting; update(); }).observe(el);
